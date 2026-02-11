@@ -1,0 +1,73 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx", // Correct for Next.js
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@components/*": [
+        "./components/*"
+      ], // Added for @components alias
+      "@components": [
+        "./components/index"
+      ], // Added for barrel imports
+      "@ui/*": [
+        "./components/ui/*"
+      ], // Optional: for UI components
+      "@utils/*": [
+        "./utils/*"
+      ], // Optional: for utilities
+      "@lib/*": [
+        "./lib/*"
+      ], // Optional: for libraries
+      "@hooks/*": [
+        "./hooks/*"
+      ] // Optional: for custom hooks
+    },
+    "baseUrl": ".",
+    "moduleDetection": "force",
+    "forceConsistentCasingInFileNames": true,
+    "allowUnreachableCode": false,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "next.config.js", // Include Next.js config if using TypeScript
+    "*.config.ts" // Include any config files
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
